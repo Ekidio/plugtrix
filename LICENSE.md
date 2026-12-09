@@ -2,7 +2,7 @@
 
 Copyright © 2026 EKIDIO SOUND. All rights reserved.
 
-PLUGTRIX FREE app is free to download and use, including in commercial music and audio productions.
+PLUGTRIX FREE is free to download and use, including in commercial music and audio productions.
 
 You may **not** sell, rent or redistribute the app, or modify and republish it.
 
